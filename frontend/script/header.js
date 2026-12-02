@@ -33,6 +33,12 @@
   }
 })();
 
+// ── Used by the Menu / About / Contact links in the nav bar ──
+function scrollToSection(id) {
+  const target = document.getElementById(id);
+  if (target) target.scrollIntoView({ block: "start" });
+}
+
 // ── Helper used by checkout.js to block guest orders ──
 function showPlaceOrderGuestPopup() {
   alert("Please log in or create an account to place an order.");
