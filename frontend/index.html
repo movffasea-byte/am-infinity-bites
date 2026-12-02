@@ -2,9 +2,36 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>A&M Infinity Bites</title>
+  <title>A&M Infinity Bites | Fresh Fruit Salad & Parfaits in Kaduna</title>
+  <meta name="description" content="Fresh fruit salad, parfaits and healthy snack bowls made daily in Kaduna. Order online from A&M Infinity Bites.">
+  <meta name="theme-color" content="#ff7f50">
+  <link rel="canonical" href="https://aminfinitybites.health/">
 
-  <link rel="icon" href="images/unnamed111.jpg" type="image/x-icon">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="A&M Infinity Bites">
+  <meta property="og:title" content="A&M Infinity Bites | Fresh Fruit Salad & Parfaits">
+  <meta property="og:description" content="Fresh fruit salad, parfaits and healthy snack bowls made daily in Kaduna.">
+  <meta property="og:url" content="https://aminfinitybites.health/">
+  <meta property="og:image" content="https://aminfinitybites.health/logo/unnamed111.jpg">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FoodEstablishment",
+    "name": "A&M Infinity Bites",
+    "url": "https://aminfinitybites.health/",
+    "image": "https://aminfinitybites.health/logo/unnamed111.jpg",
+    "telephone": "+2348072683326",
+    "servesCuisine": "Fruit salad, parfaits, healthy snacks",
+    "openingHours": "Mo-Sa 08:00-18:00",
+    "sameAs": [
+      "https://www.instagram.com/a.m_infinity_bites",
+      "https://www.tiktok.com/@am.infinity.bites"
+    ]
+  }
+  </script>
+
+  <link rel="icon" href="images/unnamed111.jpg" type="image/jpeg">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,13 +41,14 @@
 
   <link rel="stylesheet" href="stylesheet/a.mstarts.css">
   <link rel="stylesheet" href="stylesheet/auth-modal.css">
+  <link rel="stylesheet" href="stylesheet/scroll3d.css">
 </head>
 <body>
 
 <header class="main-header">
   <div class="left-header">
     <a href="a.mstarts.html">
-      <img class="logo-image" src="logo/unnamed111.jpg">
+      <img class="logo-image" src="logo/unnamed111.jpg" alt="A&M Infinity Bites logo">
     </a>
   </div>
        
@@ -42,8 +70,26 @@
   <a onclick="scrollToSection('contact')">Contact</a>
 </nav>
 
-<div class="hero">
-  <h2>Healthy • Tasty • Sweet</h2>
+<div class="hero3d">
+  <div class="hero3d-stage">
+    <div class="hero3d-scene" aria-hidden="true">
+      <span class="slice slice--orange"     style="--x:-30;--y:-26;--z:-700;--size:30;--rx:25;--ry:-30;--spin:120"></span>
+      <span class="slice slice--lime"       style="--x:32;--y:-22;--z:-900;--size:26;--rx:-35;--ry:25;--spin:-140"></span>
+      <span class="slice slice--lemon"      style="--x:-34;--y:24;--z:-500;--size:24;--rx:40;--ry:20;--spin:100"></span>
+      <span class="slice slice--grapefruit" style="--x:30;--y:28;--z:-800;--size:32;--rx:-20;--ry:-35;--spin:-110"></span>
+      <span class="slice slice--orange"     style="--x:2;--y:-40;--z:-300;--size:20;--rx:55;--ry:10;--spin:160"></span>
+      <span class="slice slice--lime"       style="--x:-8;--y:42;--z:-600;--size:22;--rx:-50;--ry:-15;--spin:-90"></span>
+      <span class="slice slice--lemon"      style="--x:44;--y:2;--z:-400;--size:18;--rx:30;--ry:-40;--spin:130"></span>
+      <span class="slice slice--grapefruit slice--wide" style="--x:-46;--y:0;--z:-650;--size:22;--rx:-30;--ry:35;--spin:-120"></span>
+      <span class="slice slice--orange slice--wide"     style="--x:18;--y:-8;--z:-1000;--size:16;--rx:45;--ry:-25;--spin:150"></span>
+      <span class="slice slice--lime slice--wide"       style="--x:-20;--y:8;--z:-1000;--size:14;--rx:-45;--ry:30;--spin:-150"></span>
+    </div>
+    <div class="hero3d-copy">
+      <h2>Healthy • Tasty • Sweet</h2>
+      <p>Fresh fruit salad, parfaits and healthy snack bowls, made daily.</p>
+      <a class="hero3d-cta" href="#menu">See the menu</a>
+    </div>
+  </div>
 </div>
 
 <section id="menu">
@@ -81,6 +127,7 @@
 </footer>
 
 <script src="script/header.js"></script>
+<script src="script/scroll3d.js"></script>
 
 <script src="data/cart.js"></script>
 <script src="script/a.mstarts.js"></script>
